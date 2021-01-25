@@ -1,0 +1,1 @@
+Po konsultacji z prowadzącym doszliśmy do wniosku, że projekt nie wymagał żadnych akcji naprawczych.
