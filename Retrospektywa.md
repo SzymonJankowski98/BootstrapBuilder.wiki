@@ -1,4 +1,5 @@
 Co jako zespół chcielibyśmy zacząć robić?
+
 -Pracować systematycznie
 -więcej commitów
 -tworzyć gałęzie
